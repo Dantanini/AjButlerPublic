@@ -1,0 +1,10 @@
+{
+  "telegram_bot_token": "",
+  "channel_origin_apks_folder_id": "",
+  "channel_apks_folder_id": "",
+  "sec_origin_apks_folder_id": "",
+  "sec_apks_folder_id": "",
+  "java_8_path":"",
+  "webhook_url": "",
+  "admin_telegram_id": 0
+}
