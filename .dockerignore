@@ -1,0 +1,12 @@
+Config/
+*.zip
+*.log
+*.tmp
+__pycache__/
+.git/
+.gitignore
+.dockerignore
+README.md
+chats.json
+*.keystore
+*.jks
